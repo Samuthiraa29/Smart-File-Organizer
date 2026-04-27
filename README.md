@@ -1,93 +1,68 @@
-# Smart File Organizer
+# Smart File Organizer (Python Automation Tool) 📂
 
-A full-stack web application for organizing files into categories and downloading them as a ZIP.
+Smart File Organizer is a Python-based automation tool that helps users organize files in a directory by categorizing them into folders such as Images, Documents, Videos, Music, and Others. This project improves file management efficiency and reduces manual effort.
 
-## Features
+---
 
-- User authentication (signup/login)
-- Multiple file upload
-- Automatic file categorization (Images, Documents, Videos, Music, Others)
-- ZIP download of organized files
-- Clean, modern UI
+## 👨‍💻 My Contribution
 
-## Prerequisites
+- Designed and developed the complete file organization logic using Python
+- Implemented file handling using built-in modules like `os` and `shutil`
+- Created automated folder categorization based on file extensions
+- Ensured smooth handling of files and directories without affecting existing folders
+- Built a user-friendly command-line interface for easy interaction
 
-- Python 3.8+
-- MongoDB installed and running locally
-- pip for package management
+---
 
-## Installation
+## 🚀 Features
 
-1. Clone or download the project files.
+- Automatically categorizes files into folders:
+  - Images (.jpg, .png, .jpeg, .gif)
+  - Documents (.pdf, .txt, .docx)
+  - Videos (.mp4, .mkv, .avi)
+  - Music (.mp3, .wav)
+  - Others (unrecognized file types)
+- Creates folders dynamically if they do not exist
+- Prevents modification of existing directories
+- Fast and efficient file sorting
+- Simple and easy-to-use interface
 
-2. Install dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
+---
 
-3. Ensure MongoDB is running on localhost:27017.
+## 🛠️ Tech Stack
 
-4. Update `.env` file with your MongoDB URI and a secure secret key:
-   ```
-   MONGO_URI=mongodb://localhost:27017/smart_file_organizer
-   SECRET_KEY=your_super_secret_key_here
-   ```
+- **Language**: Python
+- **Libraries Used**:
+  - `os` (file and directory handling)
+  - `shutil` (file moving operations)
 
-## Running the Application
+---
 
-1. Start the Flask app:
-   ```
-   python app.py
-   ```
+## ⚙️ How It Works
 
-2. Open your browser and go to `http://localhost:5000`
+1. User provides a folder path
+2. Program scans all files in the folder
+3. Identifies file types using extensions
+4. Creates required folders (if not already present)
+5. Moves files into corresponding folders
 
-3. Sign up for a new account or login with existing credentials.
+---
 
-4. On the dashboard, select a folder containing your files to upload.
+## ▶️ How to Run
 
-5. Click "Organize Files" to process and download the organized ZIP.
+1. Install Python (if not installed)
 
-## Project Structure
+2. Clone the repository
+```bash
+git clone https://github.com/yourusername/smart-file-organizer.git
+cd smart-file-organizer
+3. Run the script
+python main.py
+4. Enter the folder path
+Enter folder path to organize: C:\Users\YourName\Downloads
+5. The program will automatically organize files into categorized folders
 
-```
-Smart-File-Organizer/
-├── app.py                 # Flask backend
-├── requirements.txt       # Python dependencies
-├── .env                   # Environment variables
-├── templates/
-│   ├── index.html         # Dashboard
-│   ├── login.html         # Login page
-│   └── signup.html        # Signup page
-├── temp_uploads/          # Temporary upload directory (auto-created)
-└── README.md             # This file
-```
 
-## How It Works
+##💡 Project Purpose
 
-1. **Authentication**: Users sign up/login with secure password hashing stored in MongoDB.
-
-2. **File Upload**: Multiple files are uploaded to a temporary directory.
-
-3. **Organization**: Files are categorized based on extensions and moved to appropriate folders.
-
-4. **ZIP Creation**: All organized files are compressed into a ZIP file.
-
-5. **Download**: The ZIP file is automatically sent to the user for download.
-
-6. **Cleanup**: Temporary files are cleared after each upload.
-
-## Security Features
-
-- Secure password hashing with Werkzeug
-- Filename sanitization
-- Session-based authentication
-- Duplicate filename handling
-
-## Categories
-
-- **Images**: .jpg, .jpeg, .png, .gif, .bmp, .webp
-- **Documents**: .pdf, .docx, .doc, .txt, .xlsx, .pptx
-- **Videos**: .mp4, .mkv, .avi, .mov
-- **Music**: .mp3, .wav, .flac, .m4a
-- **Others**: All other file types
+This project was developed to solve the common problem of unorganized files in directories and to demonstrate automation using Python in real-world scenarios.
